@@ -1,0 +1,8 @@
+node_modules
+.DS_Store
+dist
+.env
+# temp dirs used by the verification scripts
+.attempts-check/
+.scoring-check/
+.worker-build/

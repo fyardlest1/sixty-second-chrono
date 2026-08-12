@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["WebWorker", "ES2023"],
+    "outDir": "../dist/types/worker",
+    "tsBuildInfoFile": "../dist/types/worker/tsconfig.tsbuildinfo",
+    "rootDir": "../src/client/workers"
+  },
+  "include": ["../src/client/workers/**/*"],
+  "exclude": [],
+  "references": [
+    {
+      "path": "./tsconfig.shared.json"
+    }
+  ]
+}
