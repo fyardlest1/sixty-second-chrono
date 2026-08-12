@@ -30,7 +30,7 @@
     "@codemirror/view": "^6.43.8",
     "@devvit/start": "0.14.0",
     "@devvit/web": "0.14.0",
-    "@hono/node-server": "2.0.12",
+    "@hono/node-server": "2.1.0",
     "devvit": "0.14.0",
     "hono": "4.12.32",
     "react": "19.2.8",
